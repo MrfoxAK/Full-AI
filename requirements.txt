@@ -1,0 +1,6 @@
+# Shared development tools only; install domain libraries per module.
+jupyterlab>=4.2,<5
+pytest>=8.2,<9
+ruff>=0.8,<1
+mypy>=1.11,<2
+pre-commit>=3.8,<5
